@@ -1,6 +1,6 @@
 import os
 
-LINE = "I didn't forget your birthday — I gave everyone else a head start so my gift would land like a plot twist. You're welcome. (The gift is this text.)"
+LINE = "I didn't forget your birthday — I gave everyone else a head start so mine would arrive fashionably late, like a plot twist. You're welcome. (The gift is this text. The twist is there's no gift.)"
 
 MAX_CHARS = 200
 
